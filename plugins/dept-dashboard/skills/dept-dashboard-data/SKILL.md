@@ -76,6 +76,7 @@ description: DEPT 대시보드 집계 데이터(음원 스트리밍·DSP, 유튜
   2. 없으면 `codex mcp add dept-dashboard --url https://dept-mcp.lazzy.chat/mcp`로 추가한다(이미 있으면 건너뛴다).
   3. `codex mcp login dept-dashboard` 실행 → 나온 로그인 주소를 사용자의 기본 외부 브라우저로 연다. 내장 브라우저·컴퓨터 사용·플러그인 화면 클릭은 쓰지 않는다. 사용자가 대시보드 구글 로그인 → [허용]을 마칠 때까지 명령을 끄지 않고 기다린다.
   4. `codex mcp list`에서 로그인됨을 확인하고 "새 채팅을 열어야 도구가 붙어요"라고 알린다.
+- **Claude 웹·데스크톱**: 플러그인 › DEPT 대시보드 › 커넥터 dept-dashboard › [연결] → 회사 구글 로그인 → [허용]
 - **Claude Code**: `/mcp` → dept-dashboard → 인증(구글 로그인 → [허용]).
 - 권한 때문에 브라우저를 못 열면 로그인 주소를 사용자에게 보여 주고 같은 컴퓨터의 브라우저에서 열어 달라고 한다.
 - ChatGPT 대화(웹·데스크탑)에서는 회사 워크스페이스 플러그인 연결이 안 된다. Codex에서 쓰라고 안내한다.

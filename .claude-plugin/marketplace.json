@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "dept-dashboard",
-      "description": "대시보드 집계 데이터 MCP 서버(읽기 전용, 구글 로그인)",
-      "version": "1.3.2",
+      "description": "대시보드 집계 데이터 MCP 서버(읽기 전용). 설치 뒤 커넥터 dept-dashboard에서 [연결] → 회사 구글 로그인 → [허용]해야 데이터가 나옴",
+      "version": "1.3.3",
       "source": "./plugins/dept-dashboard",
       "category": "productivity"
     }
